@@ -6,12 +6,12 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 um bilhete quando um cliente insere a quantia correta para pagar a passagem. As
 máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda
 sua operação.
-1.1 Catálogo dos Atores
+<p>1.1 Catálogo dos Atores
 Ator Descrição
 Cliente Usuário da máquina de vender bilhetes.
-1.2 Diagrama dos Casos de Uso
-1.3 Especificação dos Casos de Uso
-1.3.1 CSU01 – Inserir dinheiro
+<p>1.2 Diagrama dos Casos de Uso
+<p>1.3 Especificação dos Casos de Uso
+<p>1.3.1 CSU01 – Inserir dinheiro
 Identificador CSU01
 Nome Inserir dinheiro
 Atores Cliente

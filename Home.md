@@ -6,12 +6,12 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 um bilhete quando um cliente insere a quantia correta para pagar a passagem. As
 máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda
 sua operação.
-1.1 Catálogo dos Atores
+##1.1 Catálogo dos Atores
 Ator Descrição
 Cliente Usuário da máquina de vender bilhetes.
-1.2 Diagrama dos Casos de Uso
-1.3 Especificação dos Casos de Uso
-1.3.1 CSU01 – Inserir dinheiro
+##1.2 Diagrama dos Casos de Uso
+##1.3 Especificação dos Casos de Uso
+##1.3.1 CSU01 – Inserir dinheiro
 Identificador CSU01
 Nome Inserir dinheiro
 Atores Cliente
@@ -26,15 +26,15 @@ Pontos de Inclusão N/D
 Pontos de Extensão N/D
 Fluxo Principal
 Ações do Ator Ações do Sistema
-1. O Cliente insere uma nota de papelmoeda.
-2. O Sistema mostra uma mensagem
+##1. O Cliente insere uma nota de papelmoeda.
+##2. O Sistema mostra uma mensagem
 informando para o Cliente aguardar
 alguns instantes.
-3. O Sistema valida a nota de papel-moeda
+##3. O Sistema valida a nota de papel-moeda
 inserida.
-4. O Sistema adiciona o valor ao saldo
+##4. O Sistema adiciona o valor ao saldo
 disponível.
-5. O Sistema informa que a nota de papelmoeda
+##5. O Sistema informa que a nota de papelmoeda
 foi aceita.
 6. O sistema informa o saldo atual. Caso
 de Uso é encerrado.

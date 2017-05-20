@@ -39,8 +39,10 @@ foi aceita.
 <p>6. O sistema informa o saldo atual. Caso
 de Uso é encerrado.
 Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda.
+<p>7 cliente insere nota falta ou coloca valor na nota errado.
+<p>Incluir modulo fiscal para emitir nota fiscal e aguarda a sua própria para futura conferencia.
 Ações do Ator Ações do Sistema
-<p>1. O Sistema devolve a nota de papelmoeda.
+<p>1. O Sistema devolve a nota de papelmoeda, quando ela for falsa, ou estiver algo errado na entrada.
 <p>2. Enquanto o Cliente não retirar a nota de
 papel-moeda, o Sistema informa que a
 nota de papel-moeda é inválida.
